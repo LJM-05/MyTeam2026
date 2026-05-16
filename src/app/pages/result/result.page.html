@@ -1,10 +1,18 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button (click)="goHome()">← Home</ion-button>
+    </ion-buttons>
+    <ion-title>⚽ MyTeam 2026</ion-title>
+  </ion-toolbar>
+</ion-header>
 <ion-content class="result-content">
   <div class="container" *ngIf="team">
 
     <div class="header">
       <p class="label">Your perfect team is...</p>
       <div class="team-emoji">{{ team.emoji }}</div>
-      <h1 class="team-name">{{ team.name }}</h1>
+      <h1 class="team-name">{{ team.flag }} {{ team.name }}</h1>
       <span class="style-badge">{{ team.style }}</span>
     </div>
 
@@ -19,8 +27,32 @@
       <p class="tip">💡 {{ team.cityTip }}</p>
     </div>
 
+    <div class="card player-card">
+      <h3>⭐ One to Watch</h3>
+      <div class="player-info">
+        <div class="player-number">{{ team.player.number }}</div>
+        <div>
+          <p class="player-name">{{ team.player.name }}</p>
+          <p class="player-role">{{ team.player.role }}</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="card facts-card">
+      <h3>📋 Team Facts</h3>
+      <p *ngFor="let fact of team.facts" class="fact-item">{{ fact }}</p>
+    </div>
+
+    <ion-button expand="block" (click)="exploreCities()" class="cities-btn">
+      🗺️ Explore Your Cities
+    </ion-button>
+
+    <ion-button expand="block" (click)="shareResult()" class="share-btn">
+      {{ shared ? '✅ Copied to Clipboard!' : '🔗 Share My Team' }}
+    </ion-button>
+
     <ion-button expand="block" (click)="retake()" class="retake-btn">
-      Try Again
+      Retake Quiz
     </ion-button>
 
   </div>

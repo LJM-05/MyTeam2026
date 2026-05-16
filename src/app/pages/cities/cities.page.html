@@ -1,0 +1,53 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>⚽ MyTeam 2026</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="cities-content">
+  <div class="container">
+
+    <div class="page-header">
+      <h1>🗺️ Your World Cup Cities</h1>
+      <p>{{ teamName }}'s matches will be held in these cities</p>
+    </div>
+
+    <div class="city-card" *ngFor="let city of cities">
+      <div class="city-header">
+        <div class="city-emoji">{{ city.emoji }}</div>
+        <div>
+          <h2 class="city-name">{{ city.name }}</h2>
+          <span class="city-country">{{ city.country }}</span>
+        </div>
+      </div>
+
+      <p class="city-description">{{ city.description }}</p>
+
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="info-label">🏟️ Stadium</span>
+          <span class="info-value">{{ city.stadium }}</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">👥 Capacity</span>
+          <span class="info-value">{{ city.capacity }}</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <span class="section-label">📸 Must See</span>
+        <p class="section-value">{{ city.mustSee }}</p>
+      </div>
+
+      <div class="section fan-zone">
+        <span class="section-label">🎉 Fan Zone</span>
+        <p class="section-value">{{ city.fanZone }}</p>
+      </div>
+    </div>
+
+    <ion-button expand="block" (click)="goBack()" class="back-btn">
+      ← Back to My Team
+    </ion-button>
+
+  </div>
+</ion-content>

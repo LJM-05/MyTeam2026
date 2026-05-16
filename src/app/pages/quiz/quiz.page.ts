@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
-import { IonContent, IonButton, IonProgressBar } from '@ionic/angular/standalone';
+import { IonContent, IonButton, IonProgressBar, ViewWillEnter } from '@ionic/angular/standalone';
 import { CommonModule } from '@angular/common';
 
 @Component({
@@ -10,11 +10,16 @@ import { CommonModule } from '@angular/common';
   standalone: true,
   imports: [IonContent, IonButton, IonProgressBar, CommonModule],
 })
-export class QuizPage {
+export class QuizPage implements ViewWillEnter {
   constructor(private router: Router) {}
 
   currentQuestion = 0;
   scores = { passionate: 0, tactical: 0, underdog: 0, classic: 0 };
+
+  ionViewWillEnter() {
+    this.currentQuestion = 0;
+    this.scores = { passionate: 0, tactical: 0, underdog: 0, classic: 0 };
+  }
 
   questions = [
     {

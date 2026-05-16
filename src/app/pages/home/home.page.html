@@ -1,13 +1,65 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>home</ion-title>
-  </ion-toolbar>
-</ion-header>
-
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">home</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="home-content">
+  <div class="container">
+    <div class="logo">⚽</div>
+    <h1 class="title">MyTeam 2026</h1>
+    <p class="subtitle">Don't know who to support?<br>Let us find your perfect team!</p>
+    <div class="countdown">
+      <p class="countdown-label">World Cup 2026 starts in</p>
+      <div class="countdown-grid">
+        <div class="countdown-item">
+          <span class="countdown-number">{{ days }}</span>
+          <span class="countdown-unit">Days</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number">{{ hours }}</span>
+          <span class="countdown-unit">Hours</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number">{{ minutes }}</span>
+          <span class="countdown-unit">Mins</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number">{{ seconds }}</span>
+          <span class="countdown-unit">Secs</span>
+        </div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat-item">
+        <span class="stat-number">104</span>
+        <span class="stat-label">Matches</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">48</span>
+        <span class="stat-label">Teams</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">16</span>
+        <span class="stat-label">Cities</span>
+      </div>
+    </div>
+    
+    <div class="steps-card">
+      <h3>How to Get Started</h3>
+      <div class="step">
+        <span class="step-num">1</span>
+        <span>Answer 6 quick questions</span>
+      </div>
+      <div class="step">
+        <span class="step-num">2</span>
+        <span>Get matched to your perfect team</span>
+      </div>
+      <div class="step">
+        <span class="step-num">3</span>
+        <span>Discover your World Cup journey</span>
+      </div>
+      <div class="step">
+        <span class="step-num">4</span>
+        <span>Find out where to experience the games</span>
+      </div>
+    </div>
+    <ion-button expand="block" routerLink="/quiz" class="start-btn">
+      Find My Team
+    </ion-button>
+  </div>
 </ion-content>

@@ -1,5 +1,11 @@
+:host {
+  --primary: #040273;
+  --accent: #1a56db;
+  --white: #ffffff;
+}
+
 .home-content {
-  --background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+  --background: #040273;
 }
 
 .container {
@@ -14,27 +20,105 @@
 
 .logo {
   font-size: 5rem;
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
 }
 
 .title {
-  color: white;
-  font-size: 2.5rem;
-  font-weight: 800;
+  color: #ffffff;
+  font-size: 2.8rem;
+  font-weight: 900;
+  letter-spacing: -1px;
   margin-bottom: 0.5rem;
+  font-family: 'Inter', sans-serif;
 }
 
 .subtitle {
-  color: rgba(255,255,255,0.7);
-  font-size: 1.1rem;
+  color: rgba(255,255,255,0.6);
+  font-size: 1rem;
   margin-bottom: 3rem;
   line-height: 1.6;
+  font-family: 'Inter', sans-serif;
 }
 
 .start-btn {
-  --background: #e94560;
-  --border-radius: 25px;
-  font-size: 1.1rem;
+  --background: #ffffff;
+  --color: #040273;
+  --border-radius: 8px;
+  font-size: 1rem;
   font-weight: 700;
-  width: 80%;
+  width: 85%;
+  letter-spacing: 0.5px;
+}
+
+.stats {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  background: rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 1rem 2rem;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-number {
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 900;
+  font-family: 'Inter', sans-serif;
+}
+
+.stat-label {
+  color: rgba(255,255,255,0.5);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: 'Inter', sans-serif;
+}
+
+.steps-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 1.5rem;
+  width: 85%;
+  margin-bottom: 2rem;
+  text-align: left;
+
+  h3 {
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 1rem 0;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  color: rgba(255,255,255,0.8);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+}
+
+.step-num {
+  background: #ffffff;
+  color: #040273;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.8rem;
+  flex-shrink: 0;
 }

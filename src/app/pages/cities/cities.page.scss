@@ -1,0 +1,153 @@
+.cities-content {
+    --background: #f4f6fb;
+  }
+  
+  ion-toolbar {
+    --background: #040273;
+    --color: white;
+  }
+  
+  .container {
+    padding: 1rem 1.5rem 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  
+  .page-header {
+    text-align: center;
+    padding: 1.5rem 0 0.5rem 0;
+  
+    h1 {
+      color: #040273;
+      font-size: 1.5rem;
+      font-weight: 900;
+      font-family: 'Inter', sans-serif;
+      margin: 0 0 0.5rem 0;
+    }
+  
+    p {
+      color: #7a8499;
+      font-size: 0.9rem;
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+    }
+  }
+  
+  .city-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 12px rgba(4,2,115,0.07);
+    border-top: 4px solid #040273;
+    animation: fadeInUp 0.5s ease;
+  }
+  
+  .city-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .city-emoji {
+    font-size: 2.5rem;
+  }
+  
+  .city-name {
+    color: #040273;
+    font-size: 1.4rem;
+    font-weight: 900;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+  }
+  
+  .city-country {
+    background: #f0f2ff;
+    color: #040273;
+    padding: 0.2rem 0.7rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .city-description {
+    color: #4a5568;
+    line-height: 1.7;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    margin: 0 0 1.2rem 0;
+  }
+  
+  .info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin-bottom: 1.2rem;
+  }
+  
+  .info-item {
+    background: #f4f6fb;
+    border-radius: 12px;
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  
+  .info-label {
+    color: #7a8499;
+    font-size: 0.75rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+  }
+  
+  .info-value {
+    color: #040273;
+    font-size: 0.9rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+  }
+  
+  .section {
+    background: #f4f6fb;
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .fan-zone {
+    background: #fff8f0;
+    border-left: 3px solid #d97706;
+  }
+  
+  .section-label {
+    color: #7a8499;
+    font-size: 0.75rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  
+  .section-value {
+    color: #040273;
+    font-size: 0.9rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    margin: 0;
+  }
+  
+  .back-btn {
+    --background: #040273;
+    --color: white;
+    --border-radius: 10px;
+    font-weight: 700;
+    margin-top: 0.5rem;
+  }
+  
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
