@@ -1,0 +1,27 @@
+<ion-content class="result-content">
+  <div class="container" *ngIf="team">
+
+    <div class="header">
+      <p class="label">Your perfect team is...</p>
+      <div class="team-emoji">{{ team.emoji }}</div>
+      <h1 class="team-name">{{ team.name }}</h1>
+      <span class="style-badge">{{ team.style }}</span>
+    </div>
+
+    <div class="card">
+      <p class="description">{{ team.description }}</p>
+    </div>
+
+    <div class="card travel-card">
+      <h3>✈️ Your World Cup Journey</h3>
+      <p><strong>📍 Host Cities:</strong> {{ team.city }}</p>
+      <p><strong>🏟️ Matches:</strong> {{ team.matches }}</p>
+      <p class="tip">💡 {{ team.cityTip }}</p>
+    </div>
+
+    <ion-button expand="block" (click)="retake()" class="retake-btn">
+      Try Again
+    </ion-button>
+
+  </div>
+</ion-content>

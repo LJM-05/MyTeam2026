@@ -1,27 +1,40 @@
-#container {
+.home-content {
+  --background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 2rem;
   text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+.logo {
+  font-size: 5rem;
+  margin-bottom: 1rem;
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
+.title {
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
 }
 
-#container a {
-  text-decoration: none;
+.subtitle {
+  color: rgba(255,255,255,0.7);
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+.start-btn {
+  --background: #e94560;
+  --border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  width: 80%;
 }

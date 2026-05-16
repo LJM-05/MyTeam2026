@@ -1,0 +1,19 @@
+<ion-content class="quiz-content">
+  <div class="container">
+    <ion-progress-bar [value]="progress" color="danger"></ion-progress-bar>
+    <p class="counter">Question {{ currentQuestion + 1 }} of {{ questions.length }}</p>
+
+    <div class="question-card">
+      <h2>{{ questions[currentQuestion].question }}</h2>
+    </div>
+
+    <div class="options">
+      <button
+        class="option-btn"
+        *ngFor="let option of questions[currentQuestion].options"
+        (click)="selectAnswer(option.type)">
+        {{ option.text }}
+      </button>
+    </div>
+  </div>
+</ion-content>
